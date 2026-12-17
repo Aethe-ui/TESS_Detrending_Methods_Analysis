@@ -1,0 +1,38 @@
+:root{--ice:#5fe5da;--line:#293e55;--dim:#aec2d8}
+body{margin:0;background:radial-gradient(ellipse at 75% 0,#122d47,transparent 55%),#081321;color:#edf5ff;font:18px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+.shell{max-width:1660px;margin:auto;padding:18px 2.4vw 24px}
+.topline,.bar,.heading,.foot,.brand,.tools,.switcher,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.topline,.bar,.foot{justify-content:space-between}
+.brand{font-size:25px;font-weight:750;letter-spacing:-.8px;gap:6px}.brand span{color:var(--ice);font-weight:400}
+.orbit{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#97f9e7,#3961a9);position:relative;margin-right:9px}
+.orbit:after{content:"";position:absolute;inset:10px -7px;border:2px solid #fff;border-radius:50%;transform:rotate(-26deg)}
+.eyebrow{font:600 13px/1.4 ui-monospace,monospace;color:var(--ice);letter-spacing:1.2px}
+.shell .nav-tabs{border-bottom:1px solid var(--line);margin:12px 0 0;gap:3px}
+.shell .nav-tabs .nav-link{color:var(--dim);border:0;border-radius:0;padding:13px 15px;font-size:17px}
+.shell .nav-tabs .nav-link.active,.shell .nav-tabs .nav-link:hover{color:var(--ice);background:transparent;box-shadow:inset 0 -3px var(--ice)}
+.heading{margin:20px 0;gap:19px}h1{font-size:clamp(26px,2.55vw,43px);letter-spacing:-.04em;font-weight:670;margin:0}
+h3{font-size:23px;font-weight:650;margin:10px 0 16px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.grid2.intro{grid-template-columns:minmax(0,2.3fr) minmax(305px,1fr)}
+.shell .card{display:block;background:#101f34;color:#edf5ff;padding:clamp(15px,1.55vw,28px);border:1px solid var(--line);border-radius:18px;min-width:0;box-shadow:0 15px 36px #030c171a}
+.muted,small{color:var(--dim);font-size:16px}.metric{font-size:22px;color:var(--ice)}
+.shell button:not(.nav-link),.shell .btn,.downloads a{font:inherit;font-size:16px;border:1px solid #3b536d;background:#182e45;color:#f1f7fd;border-radius:10px;min-height:44px;padding:9px 15px;cursor:pointer}
+.shell button:hover,.shell .btn:hover{border-color:var(--ice);color:var(--ice)}
+.shell button.primary,.shell button.chosen,.shell .btn-primary{color:#09212e;background:var(--ice);font-weight:650;border-color:var(--ice)}
+.switcher{gap:5px}.controls{align-items:flex-end;margin-bottom:12px}.controls .shiny-input-container{width:auto;flex:1 1 135px;min-width:0}
+input[type=checkbox]{accent-color:var(--ice);width:18px;height:18px;vertical-align:middle}
+.starstats,.downloads{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}
+.starstats div{border-top:1px solid var(--line);padding:10px 0}.starstats strong{font-size:26px;color:#ffc16c;display:block}
+#sky{width:100%;height:clamp(295px,43vh,580px);display:block;touch-action:none;cursor:crosshair;margin:10px 0}
+#readout{margin-top:12px;min-height:24px}.foot{margin-top:20px}
+.step{display:grid;grid-template-columns:82px auto;gap:12px;border-top:1px solid var(--line);padding:14px 0}
+.step strong{color:#ffc16c;font-size:32px}.step p{margin:0;color:var(--dim)}.step b{text-transform:capitalize}
+.shell .selectize-input,.shell .selectize-dropdown,.shell select{color:white;background:#19334c;border-color:#48617c;font-size:16px}
+.shell .selectize-dropdown .active{background:var(--ice);color:#081321}.selectize-input input{color:white!important}
+:focus-visible{outline:3px solid #ffc16c!important;outline-offset:3px}
+@media(max-width:960px){.grid2,.grid2.intro{grid-template-columns:1fr}.tools .eyebrow{display:none}.shell{padding:12px 0}.shell .nav-tabs .nav-link{padding:10px;font-size:15px}.heading{gap:6px}.foot span{display:none}}
+@media(max-width:520px){.downloads{grid-template-columns:1fr}}
+.shell .lab-alg-ctrl>*,.shell .lab-compare>*,.shell .lab-filters>*{min-width:0;max-width:100%}
+.shell select{min-height:44px}
+.shell details.card{margin-top:14px}.shell summary{cursor:pointer;color:var(--ice)}
+@media(max-width:1050px){.shell .lab-alg-ctrl,.shell .lab-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.shell .lab-alg-ctrl,.shell .lab-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,31 @@
+Run 80c260bf893def8436451e4d74abbf6cc9f5bc6ccfbc41ea52942e7590ee251c 
+   user  system elapsed 
+ 15.008   0.266  15.365 
+2026-12-17 04:03:10 24 completed
+2026-12-17 04:03:41 48 completed
+2026-12-17 04:04:11 72 completed
+2026-12-17 04:04:43 96 completed
+2026-12-17 04:05:12 120 completed
+2026-12-17 04:05:44 144 completed
+2026-12-17 04:06:08 168 completed
+2026-12-17 04:06:32 192 completed
+2026-12-17 04:06:55 216 completed
+2026-12-17 04:07:17 240 completed
+2026-12-17 04:07:40 264 completed
+2026-12-17 04:08:03 288 completed
+2026-12-17 04:08:26 312 completed
+2026-12-17 04:08:38 324 completed
+            status
+method_id    insufficient_baseline   ok
+  biweight                       0 1620
+  gp                            40 1580
+  loess                          0 1620
+  median                         0 1620
+  polynomial                     0 1620
+  sg                             0 1620
+  spline                         0 1620
+  ssa                           40 1580
+       status
+group   insufficient_baseline   ok
+  core                      0 1944
+  eight                    64 2528

@@ -1,0 +1,17 @@
+group,region,duration_hours,complete,method_rows,trials
+core,noisy,1.5,TRUE,216,36
+core,quiet,1.5,TRUE,216,36
+core,quiet,3,TRUE,216,36
+core,quiet,6,TRUE,216,36
+core,ramp,1.5,TRUE,360,60
+core,ramp,3,TRUE,360,60
+core,ramp,6,TRUE,360,60
+eight,noisy,1.5,TRUE,288,36
+eight,quiet,1.5,TRUE,288,36
+eight,quiet,3,TRUE,288,36
+eight,quiet,6,FALSE,32,4
+eight,quiet,6,TRUE,256,32
+eight,ramp,1.5,TRUE,480,60
+eight,ramp,3,TRUE,480,60
+eight,ramp,6,FALSE,32,4
+eight,ramp,6,TRUE,448,56

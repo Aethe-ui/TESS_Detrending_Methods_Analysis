@@ -1,0 +1,10 @@
+duration_hours,region,candidate_count,can_supply_15_distinct_centres,status
+1.5,quiet,5921,TRUE,At least 15 distinct native-cadence centres
+1.5,ramp,171,TRUE,At least 15 distinct native-cadence centres
+1.5,noisy,41,TRUE,At least 15 distinct native-cadence centres
+3,quiet,2824,TRUE,At least 15 distinct native-cadence centres
+3,ramp,126,TRUE,At least 15 distinct native-cadence centres
+3,noisy,0,FALSE,INSUFFICIENT: region/boundary/rules need review
+6,quiet,788,TRUE,At least 15 distinct native-cadence centres
+6,ramp,36,TRUE,At least 15 distinct native-cadence centres
+6,noisy,0,FALSE,INSUFFICIENT: region/boundary/rules need review

@@ -1,0 +1,6 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+*.rds binary
+*.csv text eol=lf
+*.command text eol=lf

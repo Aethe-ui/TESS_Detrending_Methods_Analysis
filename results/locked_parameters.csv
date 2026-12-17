@@ -1,0 +1,9 @@
+"method_id","window_days","degree","param_id","setting","core","input_grid","kernel_days","embedding_bins","sg_order"
+"biweight",1,NA,"w1",3,TRUE,"native",NA,NA,NA
+"gp",4,NA,"w4",5,FALSE,"30min",4,NA,NA
+"loess",2,NA,"w2",4,TRUE,"native",NA,NA,NA
+"median",1,NA,"w1",3,TRUE,"native",NA,NA,NA
+"polynomial",NA,3,"d3",3,TRUE,"native",NA,NA,NA
+"sg",2,NA,"w2",4,TRUE,"native",NA,NA,2
+"spline",4,NA,"w4",5,TRUE,"native",NA,NA,NA
+"ssa",4,NA,"w4",5,FALSE,"30min",NA,192,NA
